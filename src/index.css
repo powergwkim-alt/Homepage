@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  /* C안: 모던하면서 따뜻한 디자인 (Modern & Warm) */
+  --c-deep-green: #243c35;
+  --c-warm-beige: #e9dcc5;
+  --c-ivory: #f7f5ef;
+  --c-gold-brown: #9b7855;
+  --c-ink: #1c2623;
+  --c-muted: #5a6560;
+  --c-border: rgba(36, 60, 53, 0.12);
+
+  --font-sans-kr: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+  --font-serif-kr: 'Noto Serif KR', Georgia, serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--c-ivory);
+  color: var(--c-ink);
+}
+
+body {
+  background-color: var(--c-ivory);
+  color: var(--c-ink);
+  font-family: var(--font-sans-kr);
+  margin: 0;
+  overflow-x: hidden;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.serif-kr {
+  font-family: var(--font-serif-kr);
+}
+
+.editorial-en {
+  font-family: var(--font-editorial);
+}
+
+.mono-font {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

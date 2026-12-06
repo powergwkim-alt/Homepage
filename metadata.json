@@ -1,0 +1,8 @@
+{
+  "name": "춘천 순복음제일교회 | WELCOME HOME",
+  "description": "하나님의 사랑 안에서 함께하는 믿음의 가족 — 예배하고, 배우고, 사랑하고, 세상을 섬기는 춘천 순복음제일교회 공식 홈페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
